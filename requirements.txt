@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.52.0                      # or older pin on Python <3.12
+sentence-transformers==6.0.1      # needs Python 3.10+
+bertopic==0.17.4
+imbalanced-learn==0.14.2
+optuna==4.8.0
