@@ -10,3 +10,7 @@ sentence-transformers==6.0.1      # needs Python 3.10+
 bertopic==0.17.4
 imbalanced-learn==0.14.2
 optuna==4.8.0
+
+statsmodels
+seaborn
+pyarrow
